@@ -1,1 +1,1 @@
-[Git Workflow](wiki/Dummy Git Workflow)
+[Git Workflow](wiki/Dummy-Git-Workflow)
