@@ -1,1 +1,1 @@
-Git How to
+[Git Workflow](wiki/Dummy Git Workflow)
