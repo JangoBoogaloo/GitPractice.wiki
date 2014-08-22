@@ -1,0 +1,1 @@
+![git work flow diagram](https://github.com/JangoBoogaloo/git_doc/blob/master/doc/dummy_workflow.png)
