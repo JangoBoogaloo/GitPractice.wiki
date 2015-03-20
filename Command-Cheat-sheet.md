@@ -8,4 +8,4 @@
 * git reset --hard origin/master
 
 ### Revert a remote commit
-* git revert <commit id>
+* git revert `commit_id`
