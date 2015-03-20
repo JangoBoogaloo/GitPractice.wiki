@@ -6,3 +6,6 @@
 
 ### Throw away local commits in git
 * git reset --hard origin/master
+
+### Revert a remote commit
+* git revert <commit id>
