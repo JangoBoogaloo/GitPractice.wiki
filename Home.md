@@ -1,2 +1,2 @@
-# [Git Workflow](wiki/Dummy-Git-Workflow)
-# [Command Cheat sheet](wiki/Dummy-Git-Workflow)
+## [Git Workflow](wiki/Dummy-Git-Workflow)
+## [Command Cheat sheet](wiki/Command-Cheat-sheet)
