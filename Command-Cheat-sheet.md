@@ -1,1 +1,2 @@
-Command Cheat sheet
+### Remove local changes
+* git checkout 
