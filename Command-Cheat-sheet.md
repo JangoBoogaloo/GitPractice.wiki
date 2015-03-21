@@ -13,4 +13,4 @@
 
 ### Roll back to a previous good commit 
 * git reset --hard `good_commit_id`
-* git push --force   (**Dangerous**)
+* git push --force   (**This is dangerous action**)
