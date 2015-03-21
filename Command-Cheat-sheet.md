@@ -11,6 +11,6 @@
 * git revert `commit_id`
 
 
-### Roll back to a previous good commit (**Dangerous**)
+### Roll back to a previous good commit 
 * git reset --hard `good_commit_id`
-* git push --force
+* git push --force   (**Dangerous**)
