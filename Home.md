@@ -14,7 +14,6 @@
 ### Revert a remote commit
 * git revert `commit_id`
 
-
 ### Roll back to a previous good commit 
 * git reset --hard `good_commit_id`
 * git push --force   (**This is dangerous action**)
