@@ -1,4 +1,4 @@
-# # Git Simple Work Flow
+#_# Git Simple Work Flow
 ![git work flow diagram](https://github.com/JangoBoogaloo/git_doc/blob/master/doc/dummy_workflow.png)
 
 # Git Command Cheat Sheet
