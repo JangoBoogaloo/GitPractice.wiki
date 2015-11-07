@@ -19,6 +19,6 @@
 * git reset --hard `good_commit_id`
 * git push --force   (**This is dangerous action**)
 
-
-[Version Control](http://git-scm.com/book/en/v2/Getting-Started-About-Version-Control)
-[Software Repository](http://en.wikipedia.org/wiki/Software_repository)
+## Reference
+### [Version Control](http://git-scm.com/book/en/v2/Getting-Started-About-Version-Control)
+### [Software Repository](http://en.wikipedia.org/wiki/Software_repository)
