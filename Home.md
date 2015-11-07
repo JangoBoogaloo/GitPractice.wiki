@@ -1,7 +1,7 @@
-## Git Simple Work Flow
+# Git Simple Work Flow
 ![git work flow diagram](https://github.com/JangoBoogaloo/git_doc/blob/master/doc/dummy_workflow.png)
 
-## Git Command Cheat Sheet
+# Git Command Cheat Sheet
 ### Remove local changes
 * git checkout 
 
@@ -19,6 +19,6 @@
 * git reset --hard `good_commit_id`
 * git push --force   (**This is dangerous action**)
 
-## Reference
+# Reference
 * [Version Control](http://git-scm.com/book/en/v2/Getting-Started-About-Version-Control)
 * [Software Repository](http://en.wikipedia.org/wiki/Software_repository)
