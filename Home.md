@@ -7,6 +7,7 @@
 
 ### Remove untracked files
 * git clean -f 
+
 ### Remove untracked files in folder
 * git clean -df `Folder_Name`
 
