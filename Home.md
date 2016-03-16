@@ -8,7 +8,7 @@
 ### Remove untracked files
 * git clean -f 
 ### Remove untracked files in folder
-* git clean -df Folder
+* git clean -df `Folder_Name`
 
 ### Throw away local commits in git
 * git reset --hard origin/master
