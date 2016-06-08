@@ -1,0 +1,1 @@
+http://tutorials.pluralsight.com/devops/tips-and-cool-tricks-to-use-in-git
