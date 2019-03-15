@@ -17,6 +17,8 @@
 ### Roll back to a previous good commit 
 * git reset --hard `good_commit_id`
 * git push --force   (**This is dangerous action**)
+### Undo git add
+* git reset
 
 # Reference
 * [Version Control](http://git-scm.com/book/en/v2/Getting-Started-About-Version-Control)
